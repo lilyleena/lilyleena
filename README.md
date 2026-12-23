@@ -1,28 +1,25 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=A855F7&center=true&vCenter=true&width=600&lines=Full-Stack+Developer;Java+Backend+Developer;Spring+Boot+%2B+Next.js;Exploring+Microservices+and+Local+LLMs" alt="Full-Stack and Java Backend Developer" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=EA580C&center=true&vCenter=true&width=600&lines=Full-Stack+Developer;Java+Backend+Developer;Spring+Boot+%2B+Next.js;Exploring+Microservices+and+Local+LLMs" alt="Full-Stack and Java Backend Developer" />
 </p>
 
 <p align="center">
-  <a href="https://thalinaportfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/lina-tha/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:linatha2406@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://thalinaportfolio.vercel.app/"><img src="assets/ui/btn-portfolio.svg" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/lina-tha/"><img src="assets/ui/btn-linkedin.svg" alt="LinkedIn" /></a>
+  <a href="mailto:linatha2406@gmail.com"><img src="assets/ui/btn-email.svg" alt="Email" /></a>
 </p>
 
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
-## 📌 About Me
-```java
-public class ThaLina {
-    String location  = "Phnom Penh, Cambodia";
-    String study     = "Computer Science @ Norton University";
-    String training  = "KSHRD Basic + Advanced Courses (1,440 hours)";
-    String[] builds  = {"APIs", "web apps"};
-    String exploring = "Microservices and AI with local LLMs / RAG";
-    String goal      = "Become a dependable Java backend developer";
-}
-```
+<p align="center">
+  <img src="assets/ui/h-about.svg" width="420" alt="About Me" />
+</p>
+<p align="center">
+  <img src="assets/ui/about.svg" width="100%" alt="Tha Lina, Full-Stack and Java Backend Developer. Location: Phnom Penh, Cambodia. Study: Computer Science at Norton University. Training: KSHRD Basic and Advanced Courses (1,440 hours). Builds: APIs and web apps. Exploring: microservices and AI with local LLMs / RAG. Goal: become a dependable Java backend developer." />
+</p>
 
-## 🚀 Featured Projects
+<p align="center">
+  <img src="assets/ui/h-projects.svg" width="420" alt="Featured Projects" />
+</p>
 <p align="center">
   <img src="assets/projects/webblock.svg" width="32%" alt="WebBlock: AI-powered no-code platform for small businesses. Also my work: notification service and docs. Built with Next.js, TypeScript, Puck, shadcn/ui, Spring Boot, PostgreSQL, Docker." />
   <img src="assets/projects/kasephal.svg" width="32%" alt="Kasephal (Agri-Link): Digital agriculture marketplace connecting farmers and buyers. Built with Next.js, TypeScript, Spring Boot, PostgreSQL." />
@@ -38,18 +35,16 @@ public class ThaLina {
 </p>
 <p align="center"><sub>Source code: <a href="https://github.com/lilyleena/flushii">Flushii</a> · <a href="https://github.com/lilyleena/Acne-Studios">Acne Studios Clone</a></sub></p>
 
-## 🛠️ Languages & Tools
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,js,ts,python,kotlin,spring,nextjs,tailwind,html,css,androidstudio,postgres,docker,git,github,linux&perline=8" alt="Java, JavaScript, TypeScript, Python, Kotlin, Spring Boot, Next.js, Tailwind CSS, HTML, CSS, Android, PostgreSQL, Docker, Git, GitHub, Linux" />
+  <img src="assets/ui/h-tools.svg" width="420" alt="Languages &amp; Tools" />
 </p>
 <p align="center">
-  <img src="https://img.shields.io/badge/Microservices-6DB33F?style=for-the-badge" alt="Microservices" />
-  <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama" />
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
-  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" />
+  <img src="assets/ui/tools.svg" width="100%" alt="Java, JavaScript, TypeScript, Python, Kotlin, HTML, CSS, Spring Boot, Next.js, Tailwind CSS, Android, Microservices, PostgreSQL, Docker, Git, GitHub, Linux, Ollama, LangChain, Hugging Face" />
 </p>
 
-## 📊 GitHub Stats
+<p align="center">
+  <img src="assets/ui/h-stats.svg" width="420" alt="GitHub Stats" />
+</p>
 <p align="center">
   <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=lilyleena"><img src="https://www.gitskins.com/api/section/stats?username=lilyleena&theme=github-dark&mode=dark" alt="lilyleena's GitHub Stats" width="49%" /></a>
   <img src="https://streak-stats.demolab.com/?user=lilyleena&theme=nightowl&hide_border=true&cache_seconds=86400" alt="lilyleena's GitHub Streak" width="49%" />
@@ -62,30 +57,36 @@ public class ThaLina {
   <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=lilyleena&theme=github-dark&mode=dark" alt="lilyleena's Activity Graph" />
 </p>
 
+<p align="center">
+  <img src="assets/ui/h-journey.svg" width="420" alt="Journey" />
+</p>
 <details>
 <summary><b>🎓 Education &amp; Training</b></summary>
 
-- **KSHRD, Advanced Course** (Jul – Dec 2026, 630 hours): AI Engineering, Spring Boot Microservices, native Android
-- **KSHRD, Basic Course** (Feb – Jul 2026, 810 hours): Java, Web, Spring Boot, PostgreSQL
-- **Sisters of Code** (May – Aug 2025): UX/UI Design and Web Development
-- **Norton University** (2024 – Present): Bachelor's Degree in Computer Science
+<p align="center">
+  <img src="assets/ui/education.svg" width="100%" alt="Jul – Dec 2026: KSHRD, Advanced Course (630 hours), AI Engineering, Spring Boot Microservices, native Android. Feb – Jul 2026: KSHRD, Basic Course (810 hours), Java, Web, Spring Boot, PostgreSQL. May – Aug 2025: Sisters of Code, UX/UI Design and Web Development. 2024 – Present: Norton University, Bachelor's Degree in Computer Science" />
+</p>
 
 </details>
 
 <details>
 <summary><b>🏆 Achievements</b></summary>
 
-- Dec 2026: 14th Generation Advanced Course certificate, KSHRD
-- Jul 2026: Software Experts Training Program, 14th Basic Course, KSHRD
-- May 2026: Coding Challenge 2026, Certificate of Participation (built the HRD Community Platform with a team in 36 hours)
-- Sep 2025: Website Development and UX/UI Design certificate, Sisters of Code
-- Nov 2024: Writing Competition Runner-up, Norton University
+<p align="center">
+  <img src="assets/ui/achievements.svg" width="100%" alt="Dec 2026: 14th Generation Advanced Course certificate, KSHRD. Jul 2026: Software Experts Training Program, 14th Basic Course, KSHRD. May 2026: Coding Challenge 2026, Certificate of Participation, Built the HRD Community Platform with a team in 36 hours. Sep 2025: Web Development and UX/UI Design certificate, Sisters of Code. Nov 2024: Writing Competition Runner-up, Norton University" />
+</p>
 
 </details>
 
-## 🗣️ Languages
-Khmer (native) · English (intermediate) · Korean (beginner)
+<p align="center">
+  <img src="assets/ui/h-lang.svg" width="420" alt="Languages" />
+</p>
+<p align="center">
+  <img src="assets/ui/lang.svg" width="100%" alt="Khmer (native), English (intermediate), Korean (beginner)" />
+</p>
 
 <p align="center"><sub>Tha Lina · <a href="https://www.gitskins.com/readme-generator?template=community-creative-dev-rt3x">creative dev</a> template by <a href="https://www.gitskins.com/creators/himanshu201031">@himanshu201031</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=lilyleena">GitSkins</a></sub></p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,100:EC4899&height=120&section=footer" alt="" width="100%" />
+<p align="center">
+  <img src="assets/ui/footer.svg" width="100%" alt="Thanks for visiting" />
+</p>
