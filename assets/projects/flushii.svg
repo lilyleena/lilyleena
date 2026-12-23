@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 448" width="320" height="448">
+<defs><clipPath id="c"><path d="M16 36 H110 Q122 36 122 24 V18 Q122 4 136 4 H184 Q198 4 198 18 V24 Q198 36 210 36 H304 Q316 36 316 48 V432 Q316 444 304 444 H16 Q4 444 4 432 V48 Q4 36 16 36 Z"/></clipPath></defs><path d="M16 36 H110 Q122 36 122 24 V18 Q122 4 136 4 H184 Q198 4 198 18 V24 Q198 36 210 36 H304 Q316 36 316 48 V432 Q316 444 304 444 H16 Q4 444 4 432 V48 Q4 36 16 36 Z" fill="#FDFCFB" stroke="#A8A29E" stroke-width="1.5"/>
+<g clip-path="url(#c)" stroke="#FF9159" stroke-opacity="0.08" stroke-width="16"><path d="M230 100 L290 40 M262 108 L330 40 M-10 450 L50 390 M24 456 L84 396"/></g>
+<rect x="128" y="12" width="64" height="19" rx="9.5" fill="#F1EFEE" stroke="#A8A29E" stroke-width="1.5"/>
+<text x="28" y="66" font-family="'Plus Jakarta Sans','Segoe UI',Helvetica,Arial,sans-serif" font-size="11" font-weight="700" fill="#C2510F" >TELEGRAM MINI APP</text>
+<rect x="234" y="52" width="58" height="21" rx="8" fill="#D4F455" stroke="#65730F" stroke-width="1"/>
+<text x="263" y="66" font-family="'Plus Jakarta Sans','Segoe UI',Helvetica,Arial,sans-serif" font-size="11" font-weight="700" fill="#111" text-anchor="middle">Live</text>
+<circle cx="50" cy="110" r="22" fill="#BE185D" stroke="#111"/>
+<text x="50" y="115" font-family="'Plus Jakarta Sans','Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">FL</text>
+<text x="82" y="105" font-family="'Passion One','Arial Black','Segoe UI Black',Impact,sans-serif" font-size="21" font-weight="900" fill="#111" >Flushii</text>
+<text x="82" y="124" font-family="'Plus Jakarta Sans','Segoe UI',Helvetica,Arial,sans-serif" font-size="12" font-weight="600" fill="#292524" >Social photobooth</text>
+<path d="M28 144 H292" stroke="#D6D3D1"/>
+<text x="28" y="168" font-family="'Plus Jakarta Sans','Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="400" fill="#57534E" >Privacy-first social photobooth as a</text>
+<text x="28" y="186" font-family="'Plus Jakarta Sans','Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="400" fill="#57534E" >Telegram Mini App, with live group</text>
+<text x="28" y="204" font-family="'Plus Jakarta Sans','Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="400" fill="#57534E" >booths.</text>
+<rect x="28" y="238" width="60" height="20" rx="6" fill="#fff" stroke="#A8A29E" stroke-width="1"/>
+<text x="58.0" y="252" font-family="'Plus Jakarta Sans','Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" font-weight="600" fill="#111" text-anchor="middle">Next.js</text>
+<rect x="94" y="238" width="53" height="20" rx="6" fill="#fff" stroke="#A8A29E" stroke-width="1"/>
+<text x="120.5" y="252" font-family="'Plus Jakarta Sans','Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" font-weight="600" fill="#111" text-anchor="middle">WebRTC</text>
+<rect x="153" y="238" width="72" height="20" rx="6" fill="#fff" stroke="#A8A29E" stroke-width="1"/>
+<text x="189.0" y="252" font-family="'Plus Jakarta Sans','Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" font-weight="600" fill="#111" text-anchor="middle">WebSocket</text>
+<rect x="28" y="264" width="79" height="20" rx="6" fill="#fff" stroke="#A8A29E" stroke-width="1"/>
+<text x="67.5" y="278" font-family="'Plus Jakarta Sans','Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" font-weight="600" fill="#111" text-anchor="middle">Canvas API</text>
+<rect x="113" y="264" width="60" height="20" rx="6" fill="#fff" stroke="#A8A29E" stroke-width="1"/>
+<text x="143.0" y="278" font-family="'Plus Jakarta Sans','Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" font-weight="600" fill="#111" text-anchor="middle">Zustand</text>
+<rect x="179" y="264" width="79" height="20" rx="6" fill="#fff" stroke="#A8A29E" stroke-width="1"/>
+<text x="218.5" y="278" font-family="'Plus Jakarta Sans','Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" font-weight="600" fill="#111" text-anchor="middle">Playwright</text>
+<rect x="28" y="316" width="84" height="42" rx="8" fill="#D4F455" stroke="#111" stroke-width="1"/>
+<text x="35" y="351" font-family="'Plus Jakarta Sans','Segoe UI',Helvetica,Arial,sans-serif" font-size="10" font-weight="700" fill="#111" >Group booths</text>
+<rect x="118" y="316" width="84" height="42" rx="8" fill="#FFA6E7" stroke="#111" stroke-width="1"/>
+<text x="125" y="351" font-family="'Plus Jakarta Sans','Segoe UI',Helvetica,Arial,sans-serif" font-size="10" font-weight="700" fill="#111" >Privacy</text>
+<path d="M28 366 H292" stroke="#D6D3D1"/>
+<text x="28" y="387" font-family="'Plus Jakarta Sans','Segoe UI',Helvetica,Arial,sans-serif" font-size="9.5" font-weight="600" fill="#57534E" >DEMO</text>
+<text x="66" y="388" font-family="'Passion One','Arial Black','Segoe UI Black',Impact,sans-serif" font-size="15" font-weight="900" fill="#111" >Online</text>
+<rect x="232" y="376" width="2" height="13" fill="#111"/>
+<rect x="236" y="376" width="1" height="13" fill="#111"/>
+<rect x="239" y="376" width="2" height="13" fill="#111"/>
+<rect x="242" y="376" width="1" height="13" fill="#111"/>
+<rect x="244" y="376" width="1" height="13" fill="#111"/>
+<rect x="246" y="376" width="2" height="13" fill="#111"/>
+<rect x="249" y="376" width="3" height="13" fill="#111"/>
+<rect x="254" y="376" width="3" height="13" fill="#111"/>
+<rect x="258" y="376" width="2" height="13" fill="#111"/>
+<rect x="262" y="376" width="1" height="13" fill="#111"/>
+<rect x="265" y="376" width="1" height="13" fill="#111"/>
+<rect x="267" y="376" width="1" height="13" fill="#111"/>
+<rect x="270" y="376" width="1" height="13" fill="#111"/>
+<rect x="273" y="376" width="1" height="13" fill="#111"/>
+<rect x="275" y="376" width="1" height="13" fill="#111"/>
+<rect x="278" y="376" width="3" height="13" fill="#111"/>
+<rect x="283" y="376" width="3" height="13" fill="#111"/>
+<rect x="287" y="376" width="2" height="13" fill="#111"/>
+<rect x="290" y="376" width="2" height="13" fill="#111"/>
+<rect x="30" y="402" width="262" height="28" rx="11" fill="#111" stroke="none" stroke-width="1"/>
+<rect x="28" y="400" width="262" height="28" rx="11" fill="#FF9159" stroke="#111" stroke-width="1.3"/>
+<text x="159.0" y="418" font-family="'Plus Jakarta Sans','Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5" font-weight="700" fill="#111" text-anchor="middle">View live ↗</text>
+</svg>

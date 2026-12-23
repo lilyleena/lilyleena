@@ -1,5 +1,3 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,100:EC4899&height=200&section=header&text=Tha%20Lina&fontSize=60&fontColor=ffffff&fontAlignY=35&animation=fadeIn" alt="Tha Lina" width="100%" />
-
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=A855F7&center=true&vCenter=true&width=600&lines=Full-Stack+Developer;Java+Backend+Developer;Spring+Boot+%2B+Next.js;Exploring+Microservices+and+Local+LLMs" alt="Full-Stack and Java Backend Developer" />
 </p>
@@ -25,56 +23,20 @@ public class ThaLina {
 ```
 
 ## 🚀 Featured Projects
-<table>
-<tr>
-<td width="50%" valign="top">
-<h3>WebBlock</h3>
-<p>AI-powered no-code platform for small businesses. My work: UX/UI, visual web editor, Android app, notification service, docs.</p>
-<p><sub><code>Next.js</code> <code>TypeScript</code> <code>Puck</code> <code>shadcn/ui</code> <code>Spring Boot</code> <code>PostgreSQL</code> <code>Docker</code></sub></p>
-</td>
-<td width="50%" valign="top">
-<h3>Kasephal (Agri-Link)</h3>
-<p>Digital agriculture marketplace connecting farmers and buyers. My work: UX/UI, frontend and API integration, docs.</p>
-<p><sub><code>Next.js</code> <code>TypeScript</code> <code>Spring Boot</code> <code>PostgreSQL</code></sub></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3>Flushii</h3>
-<p>Privacy-first social photobooth as a Telegram Mini App, with live group booths.</p>
-<p><sub><code>Next.js</code> <code>WebRTC</code> <code>WebSocket</code> <code>Canvas API</code> <code>Zustand</code> <code>Playwright</code></sub></p>
-<p><a href="https://t.me/flushiibot/flushii"><b>Live ↗</b></a> · <a href="https://github.com/lilyleena/flushii"><b>Code ↗</b></a></p>
-</td>
-<td width="50%" valign="top">
-<h3>Quizly</h3>
-<p>Classroom quiz app with instant grading and per-question analytics.</p>
-<p><sub><code>Next.js</code> <code>Spring Boot</code> <code>PostgreSQL</code> <code>Keycloak</code> <code>Docker</code></sub></p>
-<p><a href="https://quizly-pied.vercel.app/"><b>Live ↗</b></a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3>CozyTask</h3>
-<p>Gamified daily planner with a pixel companion, calendar and Pomodoro timer.</p>
-<p><sub><code>Next.js</code> <code>TypeScript</code> <code>Tailwind CSS</code></sub></p>
-<p><a href="https://cozy-task.vercel.app/"><b>Live ↗</b></a></p>
-</td>
-<td width="50%" valign="top">
-<h3>Koh Kong</h3>
-<p>Editorial landing page about Cambodia's southern coast.</p>
-<p><sub><code>Next.js</code></sub></p>
-<p><a href="https://kohkong-landing.vercel.app/"><b>Live ↗</b></a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3>Acne Studios Clone</h3>
-<p>My first project: a study clone of an e-commerce store (not affiliated with the brand).</p>
-<p><sub><code>HTML</code> <code>CSS</code> <code>JavaScript</code></sub></p>
-<p><a href="https://acne-studios-tau.vercel.app/"><b>Live ↗</b></a> · <a href="https://github.com/lilyleena/Acne-Studios"><b>Code ↗</b></a></p>
-</td>
-</tr>
-</table>
+<p align="center">
+  <img src="assets/projects/webblock.svg" width="32%" alt="WebBlock: AI-powered no-code platform for small businesses. Also my work: notification service and docs. Built with Next.js, TypeScript, Puck, shadcn/ui, Spring Boot, PostgreSQL, Docker." />
+  <img src="assets/projects/kasephal.svg" width="32%" alt="Kasephal (Agri-Link): Digital agriculture marketplace connecting farmers and buyers. Built with Next.js, TypeScript, Spring Boot, PostgreSQL." />
+  <a href="https://t.me/flushiibot/flushii"><img src="assets/projects/flushii.svg" width="32%" alt="Flushii: Privacy-first social photobooth as a Telegram Mini App, with live group booths. Built with Next.js, WebRTC, WebSocket, Canvas API, Zustand, Playwright." /></a>
+</p>
+<p align="center">
+  <a href="https://quizly-pied.vercel.app/"><img src="assets/projects/quizly.svg" width="32%" alt="Quizly: Classroom quiz app with instant grading and per-question analytics. Built with Next.js, Spring Boot, PostgreSQL, Keycloak, Docker." /></a>
+  <a href="https://cozy-task.vercel.app/"><img src="assets/projects/cozytask.svg" width="32%" alt="CozyTask: Gamified daily planner with a pixel companion, calendar and Pomodoro timer. Built with Next.js, TypeScript, Tailwind CSS." /></a>
+  <a href="https://kohkong-landing.vercel.app/"><img src="assets/projects/kohkong.svg" width="32%" alt="Koh Kong: Editorial landing page about Cambodia's southern coast. Built with Next.js." /></a>
+</p>
+<p align="center">
+  <a href="https://acne-studios-tau.vercel.app/"><img src="assets/projects/acne-clone.svg" width="32%" alt="Acne Studios Clone: A study clone of an e-commerce store (not affiliated with the brand). Built with HTML, CSS, JavaScript." /></a>
+</p>
+<p align="center"><sub>Source code: <a href="https://github.com/lilyleena/flushii">Flushii</a> · <a href="https://github.com/lilyleena/Acne-Studios">Acne Studios Clone</a></sub></p>
 
 ## 🛠️ Languages & Tools
 <p align="center">
