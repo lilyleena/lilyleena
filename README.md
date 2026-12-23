@@ -30,10 +30,7 @@
   <a href="https://cozy-task.vercel.app/"><img src="assets/projects/cozytask.svg" width="32%" alt="CozyTask: Gamified daily planner with a pixel companion, calendar and Pomodoro timer. Built with Next.js, TypeScript, Tailwind CSS." /></a>
   <a href="https://kohkong-landing.vercel.app/"><img src="assets/projects/kohkong.svg" width="32%" alt="Koh Kong: Editorial landing page about Cambodia's southern coast. Built with Next.js." /></a>
 </p>
-<p align="center">
-  <a href="https://acne-studios-tau.vercel.app/"><img src="assets/projects/acne-clone.svg" width="32%" alt="Acne Studios Clone: A study clone of an e-commerce store (not affiliated with the brand). Built with HTML, CSS, JavaScript." /></a>
-</p>
-<p align="center"><sub>Source code: <a href="https://github.com/lilyleena/flushii">Flushii</a> · <a href="https://github.com/lilyleena/Acne-Studios">Acne Studios Clone</a></sub></p>
+<p align="center"><sub>Source code: <a href="https://github.com/lilyleena/flushii">Flushii</a></sub></p>
 
 <p align="center">
   <img src="assets/ui/h-tools.svg" width="420" alt="Languages &amp; Tools" />
